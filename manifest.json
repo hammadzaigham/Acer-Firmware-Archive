@@ -1,0 +1,468 @@
+{
+    "createdUtc":  "2026-12-26T23:42:36.0117732Z",
+    "fileCount":  77,
+    "files":  [
+                  {
+                      "path":  "ANV15-51/1.53/a3d916ee06c2950478195659901c9c8e2c7a2d890cd3718230753c421a41c285.zip",
+                      "size":  20291628,
+                      "sha256":  "a3d916ee06c2950478195659901c9c8e2c7a2d890cd3718230753c421a41c285",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/ANV15-51/1.53/official/ANV15-51/1.53/a3d916ee06c2950478195659901c9c8e2c7a2d890cd3718230753c421a41c285.zip"
+                  },
+                  {
+                      "path":  "ANV16-41/1.16/3ac33f69671f742c075abaae9895dc0b0ffdbc81406f14a3fdd2bb3703da8a83.zip",
+                      "size":  14773454,
+                      "sha256":  "3ac33f69671f742c075abaae9895dc0b0ffdbc81406f14a3fdd2bb3703da8a83",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/ANV16-41/1.16/official/ANV16-41/1.16/3ac33f69671f742c075abaae9895dc0b0ffdbc81406f14a3fdd2bb3703da8a83.zip"
+                  },
+                  {
+                      "path":  "ANV16-41/1.16/extracted/1-abobios.bin",
+                      "size":  35775152,
+                      "sha256":  "f9ae1c7179e55f89dd5582e74d2ca8af90c0ee1400a484d4a0e55b411bf75640",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/ANV16-41/1.16/images/65245d3cf3684f6676b4196b0937d55b36ca356e31b355be76dc17f924b6c5fa/members/1-abobios.bin"
+                  },
+                  {
+                      "path":  "ANV16-41/1.16/extracted/1-abobios_iflash_ec_0.bin",
+                      "size":  163840,
+                      "sha256":  "717924ff9ef7998ad9a91ef2cca75657c5de73591a59109e42a14b4a14992958",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/ANV16-41/1.16/images/65245d3cf3684f6676b4196b0937d55b36ca356e31b355be76dc17f924b6c5fa/members/1-abobios_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "ANV16-41/1.16/JH6FH116.7z",
+                      "size":  14669008,
+                      "sha256":  "6be95a35499776a36ce13f9c9a679c21d751264ea47e9f41f1a386e9f8442fe7",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/ANV16-41/1.16/3ac33f69671f742c075abaae9895dc0b0ffdbc81406f14a3fdd2bb3703da8a83-0-JH6FH116.7z"
+                  },
+                  {
+                      "path":  "ec-research/ZBJ-KQ_EC_1.08.bin",
+                      "size":  163840,
+                      "sha256":  "b219febc6d65f8393dc6f9e286ae62fe40bf08a7bf43b845f0cbc3bc6884554e",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/ec-research/ZBJ-KQ_EC_1.08.bin"
+                  },
+                  {
+                      "path":  "ec-research/ZPC_EC_1.05.bin",
+                      "size":  159744,
+                      "sha256":  "f87fdb1f2fe8593817b71fa0d6fbae25ffc716df9711e9dc99b479f737d0c1eb",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/ec-research/ZPC_EC_1.05.bin"
+                  },
+                  {
+                      "path":  "git-archive/retired-remote-branches.bundle",
+                      "size":  42977988,
+                      "sha256":  "9f6d1ee3ac1fae7c22b9a59bf6d08e784cba94fa3094eaa7a57001bb245c484f",
+                      "originalPath":  "publication-archive/retired-remote-branches.bundle"
+                  },
+                  {
+                      "path":  "PH16-71/1.16/BIOS_116.7z",
+                      "size":  12423893,
+                      "sha256":  "4b71327161252e2ccabcc5fd0c33c04b5e985a9d9ddcdb8f623b2a33c1a0de2d",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/PH16-71/1.16/e18fb03d4d86205a19f30bac434d5664e9a45255e24e088200597190418283b0-0-BIOS_116.7z"
+                  },
+                  {
+                      "path":  "PH16-71/1.16/e18fb03d4d86205a19f30bac434d5664e9a45255e24e088200597190418283b0.zip",
+                      "size":  14671277,
+                      "sha256":  "e18fb03d4d86205a19f30bac434d5664e9a45255e24e088200597190418283b0",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH16-71/1.16/official/PH16-71/1.16/e18fb03d4d86205a19f30bac434d5664e9a45255e24e088200597190418283b0.zip"
+                  },
+                  {
+                      "path":  "PH16-72/1.11/ede874f4d6b566eff627e88b931a1cb4a8a2f7ce9c754753c7bb27e1e9661d62.zip",
+                      "size":  14883580,
+                      "sha256":  "ede874f4d6b566eff627e88b931a1cb4a8a2f7ce9c754753c7bb27e1e9661d62",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH16-72/1.11/official/PH16-72/1.11/ede874f4d6b566eff627e88b931a1cb4a8a2f7ce9c754753c7bb27e1e9661d62.zip"
+                  },
+                  {
+                      "path":  "PH16-72/1.11/ZGWB_V1_11.7z",
+                      "size":  12835591,
+                      "sha256":  "787a890d7a8b3e044f6e211fd51c64876225d9b68d7bd4a8f66a0d03ea644265",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/PH16-72/1.11/ede874f4d6b566eff627e88b931a1cb4a8a2f7ce9c754753c7bb27e1e9661d62-0-ZGWB_V1_11.7z"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/Acer-V154.zip",
+                      "size":  13545997,
+                      "sha256":  "baf79e0562699f0aec64bde1fa36ecda52da986e749121dd0bae5bf0c2f9f408",
+                      "originalPath":  "issue-152/Acer-V154.zip"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/BIOS_V1.52_ec_0.bin",
+                      "size":  159744,
+                      "sha256":  "1d5df5850ef352b3b2f53ed11c19bccb112aa4245dab35285b444403f2071af9",
+                      "originalPath":  "issue-152/BIOS_V1.52_ec_0.bin"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/DSDT_0.bin",
+                      "size":  513785,
+                      "sha256":  "ce6640539e68cddb2b2a2dbba2494bca1b57f492d219ad0d51074995ba9011e2",
+                      "originalPath":  "issue-152/DSDT_0.bin"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/DSDT_0.dsl",
+                      "size":  3216059,
+                      "sha256":  "f54b30f0bc849e34dbaa48f731145d9a2624323d559214cca397f182e94d19ca",
+                      "originalPath":  "issue-152/DSDT_0.dsl"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/PH18-73.zip",
+                      "size":  246881,
+                      "sha256":  "00555bd3b7ee75333f69d4906620e8e45bddc4e07f4a05042b34e663f89aab5c",
+                      "originalPath":  "issue-152/PH18-73.zip"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/ZPD_EC_1.09.bin",
+                      "size":  262144,
+                      "sha256":  "05606e13e7da8f1b23ce3fedbc6c59910a962304cb4edb3338b67c54644e9bbc",
+                      "originalPath":  "issue-152/ZPD_EC_1.09.bin"
+                  },
+                  {
+                      "path":  "PH18-73/1.54/ZPD_V1_54.7z",
+                      "size":  13433783,
+                      "sha256":  "cd9e4a4a015c36d7717155ffdd1bf2d19cf16b0fff086ba76b9771082bfcdc9b",
+                      "originalPath":  "issue-152/ZPD_V1_54.7z"
+                  },
+                  {
+                      "path":  "PH315-52/1.12/0302b52b12eb5409845d5b8ed22c4371f62ae2a65122e7505805a92a0f2cc1f3.zip",
+                      "size":  9525477,
+                      "sha256":  "0302b52b12eb5409845d5b8ed22c4371f62ae2a65122e7505805a92a0f2cc1f3",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-52/1.12/official/PH315-52/1.12/0302b52b12eb5409845d5b8ed22c4371f62ae2a65122e7505805a92a0f2cc1f3.zip"
+                  },
+                  {
+                      "path":  "PH315-52/1.12/extracted/5-Covini112_ec_0.bin",
+                      "size":  159744,
+                      "sha256":  "9bdfbf838afbae202cbbc869edef0bc5045d6131aa8678d15777f48a850f0c21",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-52/1.12/images/52d1943d201ef3186ccf105b9fa65fcd189004d2d77d41dfaaed93977eb6f695/members/5-Covini112_ec_0.bin"
+                  },
+                  {
+                      "path":  "PH315-53/2.04/629ae8ba3a34c1daaff9dea899f11e379f16ab8a323b74ad14407ab5f9eab2b0.zip",
+                      "size":  22006739,
+                      "sha256":  "629ae8ba3a34c1daaff9dea899f11e379f16ab8a323b74ad14407ab5f9eab2b0",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-53/2.04/official/PH315-53/2.04/629ae8ba3a34c1daaff9dea899f11e379f16ab8a323b74ad14407ab5f9eab2b0.zip"
+                  },
+                  {
+                      "path":  "PH315-53/2.04/extracted/5-FH53Mx64_iflash_ec_0.bin",
+                      "size":  131072,
+                      "sha256":  "708f866e6070bc8ac5aa0ce82212cf6f210b0f9e5770f29911dcbdff6128c956",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-53/2.04/images/df5c379347c8e166f53df3467408e1870fe9f14d9b2c80fef03b4c6fdc2ab64b/members/5-FH53Mx64_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "PH315-53/2.04/extracted/6-GH53Mx64_iflash_ec_0.bin",
+                      "size":  131072,
+                      "sha256":  "38e3e63a485db008fa5b5d58e6e100a56a013f6c92b01febcdec73ebac51fe18",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-53/2.04/images/df5c379347c8e166f53df3467408e1870fe9f14d9b2c80fef03b4c6fdc2ab64b/members/6-GH53Mx64_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "PH315-54/1.15/438aae1fbac80bcd875d332bc6abc632c3eb4dae855d730f8abb21100e845d41.zip",
+                      "size":  29835859,
+                      "sha256":  "438aae1fbac80bcd875d332bc6abc632c3eb4dae855d730f8abb21100e845d41",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-54/1.15/official/PH315-54/1.15/438aae1fbac80bcd875d332bc6abc632c3eb4dae855d730f8abb21100e845d41.zip"
+                  },
+                  {
+                      "path":  "PH315-54/1.15/extracted/6-GH5XGx64_RTK_iflash_ec_0.bin",
+                      "size":  131072,
+                      "sha256":  "ff9191301a28da6cf06d9e578369aeba904b4ced2e744aaa5263fe9412d583e4",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-54/1.15/images/35169ccc4f8577877aa2555ac672ad053d87c962fbf6d40f32830b538b7d6220/members/6-GH5XGx64_RTK_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "PH315-54/1.15/extracted/7-GH5XGx64_TI_iflash_ec_0.bin",
+                      "size":  131072,
+                      "sha256":  "673bd5c1bea199b3ae1f9aad36855cddb3048b7018ce3a6484c53857dd57d154",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PH315-54/1.15/images/35169ccc4f8577877aa2555ac672ad053d87c962fbf6d40f32830b538b7d6220/members/7-GH5XGx64_TI_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "PHN16-71/1.13/01800b4a1f3ec299329e870f68213a075093aa078c8b160d011d30b592dcae6a.zip",
+                      "size":  14639666,
+                      "sha256":  "01800b4a1f3ec299329e870f68213a075093aa078c8b160d011d30b592dcae6a",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-71/1.13/official/PHN16-71/1.13/01800b4a1f3ec299329e870f68213a075093aa078c8b160d011d30b592dcae6a.zip"
+                  },
+                  {
+                      "path":  "PHN16-71/1.13/BIOS_113.7z",
+                      "size":  12299192,
+                      "sha256":  "76dd7b23b67b6a06bd708a35ad0ce77797b52fbf60268504f27356757ff287b0",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/PHN16-71/1.13/01800b4a1f3ec299329e870f68213a075093aa078c8b160d011d30b592dcae6a-0-BIOS_113.7z"
+                  },
+                  {
+                      "path":  "PHN16-71/1.18/651d65080cfa4cec3890f4da9686943648617185148e0b4677b855c810244d27.zip",
+                      "size":  14475695,
+                      "sha256":  "651d65080cfa4cec3890f4da9686943648617185148e0b4677b855c810244d27",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-71/1.20/official/PHN16-71/1.18/651d65080cfa4cec3890f4da9686943648617185148e0b4677b855c810244d27.zip"
+                  },
+                  {
+                      "path":  "PHN16-71/1.18/ZGRJ_118.7z",
+                      "size":  12008042,
+                      "sha256":  "635923aee2a8c50783d033bb62c15a75330cc42382372cb168cb6efe863cd2c6",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/PHN16-71/1.18/651d65080cfa4cec3890f4da9686943648617185148e0b4677b855c810244d27-0-ZGRJ_118.7z"
+                  },
+                  {
+                      "path":  "PHN16-71/1.20/34341b2b172f9b823c5edd39d3044dfdf21a9d6fe3c82b75acda22d3f8a28d2d.zip",
+                      "size":  48315,
+                      "sha256":  "34341b2b172f9b823c5edd39d3044dfdf21a9d6fe3c82b75acda22d3f8a28d2d",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-71/1.20/official/PHN16-71/1.20/34341b2b172f9b823c5edd39d3044dfdf21a9d6fe3c82b75acda22d3f8a28d2d.zip"
+                  },
+                  {
+                      "path":  "PHN16-71/1.20/34341b2b172f9b823c5edd39d3044dfdf21a9d6fe3c82b75acda22d3f8a28d2d-0-BIOS_Update_Instructions.pdf",
+                      "size":  56041,
+                      "sha256":  "743f4062b799289edc7280741b8ee7aec1de5a7d431a7b95952ae094a7b5e8fc",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-71/1.20/official/PHN16-71/1.20/34341b2b172f9b823c5edd39d3044dfdf21a9d6fe3c82b75acda22d3f8a28d2d-0-BIOS_Update_Instructions.pdf"
+                  },
+                  {
+                      "path":  "PHN16-71/1.20/extracted/BIOS_1.20_ec_0.bin",
+                      "size":  159744,
+                      "sha256":  "266dca8621ac14f85efab40c01d38165237ae10f641f19df802d1510f9812c95",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-71/1.20/images/5c1be17803e3c37e44d09701df9d41a215bb7d41c69ce0b2a6bd3b4788bd16c3/BIOS_1.20_ec_0.bin"
+                  },
+                  {
+                      "path":  "PHN16-72/1.20/81374a6afd2a5948de5dc7ea4c37e3345fd098ea2ec491ea4acc0a3021b27716.zip",
+                      "size":  13347457,
+                      "sha256":  "81374a6afd2a5948de5dc7ea4c37e3345fd098ea2ec491ea4acc0a3021b27716",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-72/1.20/official/PHN16-72/1.20/81374a6afd2a5948de5dc7ea4c37e3345fd098ea2ec491ea4acc0a3021b27716.zip"
+                  },
+                  {
+                      "path":  "PHN16-72/1.20/extracted/1-abobios.bin",
+                      "size":  39722000,
+                      "sha256":  "a58843d551effa7cfc1401f6087cb6ae494d81368dd388f742aa3d2709b01311",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-72/1.20/images/aec1fb2507fde41f6a63c475b5a8c7ef746735676c7532884411c191e836eee8/members/1-abobios.bin"
+                  },
+                  {
+                      "path":  "PHN16-72/1.20/extracted/1-abobios_iflash_ec_0.bin",
+                      "size":  163840,
+                      "sha256":  "b2c8068152176da9a2947435802116debf03419749b31e6b2a35dca6bdf33c9d",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PHN16-72/1.20/images/aec1fb2507fde41f6a63c475b5a8c7ef746735676c7532884411c191e836eee8/members/1-abobios_iflash_ec_0.bin"
+                  },
+                  {
+                      "path":  "PHN16-72/1.20/JH63T120.7z",
+                      "size":  13240742,
+                      "sha256":  "e67b36028e87643e55a391f15e0e8531cad1d9c59cd517a910eabccc025de04e",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/official/PHN16-72/1.20/81374a6afd2a5948de5dc7ea4c37e3345fd098ea2ec491ea4acc0a3021b27716-0-JH63T120.7z"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/DSDT_0.bin",
+                      "size":  512018,
+                      "sha256":  "3d9fdda833f4638f2748aa4db5c7d67e6d4f2727fafafd0160034bc89389e529",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/DSDT_0.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/FACP_2.bin",
+                      "size":  276,
+                      "sha256":  "11684900f629b66d8e187d7c212808d0ed18bb305848d56743b8a8fc85eb1b21",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/FACP_2.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/FACS_1.bin",
+                      "size":  64,
+                      "sha256":  "511c03a3e4f82896dca3c393b4ca2c5e0368819f62c1fede44d4b14a5ecefc5d",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/FACS_1.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/macan-dsdt.dsl",
+                      "size":  3206761,
+                      "sha256":  "2f745bce319b3a5d5fbefdf41dc27beae38d426d1a403431546c3709dbad726d",
+                      "originalPath":  "issue97/macan-dsdt.dsl"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_10.bin",
+                      "size":  7087,
+                      "sha256":  "9120b0501897a0d6d909023300c37f49372106c882bf62a0c5129b288c973fbd",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_10.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_11.bin",
+                      "size":  5664,
+                      "sha256":  "0253fca4879d5a22cf4c636fa31e275cba6315460a20ad71499dc2bb15471807",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_11.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_12.bin",
+                      "size":  4937,
+                      "sha256":  "9fb37ba9cc5cfe65eeb8cdbd4f2cccc0000aa1d22989fc80ffa415f00b9eab27",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_12.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_13.bin",
+                      "size":  4027,
+                      "sha256":  "2983e2ba31ce334245563a5c5a2a7446e5e1e2d3a9bb168301ddb3155e83bee4",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_13.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_14.bin",
+                      "size":  15304,
+                      "sha256":  "880c7838f1d74c1aa3a2f324de6c153f89a5f2f9d495015a97fe635d12979291",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_14.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_15.bin",
+                      "size":  9397,
+                      "sha256":  "920339eb49ebef4f5da3b1121f8fddbe72f3c3a3aac3bed15c56288fc37eb70a",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_15.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_16.bin",
+                      "size":  39967,
+                      "sha256":  "6b8380eacb471dc14ff921107d1c88feada8f9adaebd665c8a9fe4ef92a5f359",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_16.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_17.bin",
+                      "size":  101,
+                      "sha256":  "bf419e21723b4161c499eb7b05c7f6c781529031baed9ae9dad2a5db0043dd38",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_17.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_18.bin",
+                      "size":  1915,
+                      "sha256":  "96962fac955463b115a8a2c47e4e3d80abbb23245ab42bd5af098b39c145ff01",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_18.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_19.bin",
+                      "size":  20131,
+                      "sha256":  "ef0ff5a8e0ac1aa4ed55dabe2e00533b75057ff4a751cd561bc9aeb5d483a77f",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_19.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_21.bin",
+                      "size":  6115,
+                      "sha256":  "3064b43fc56dcb7199c357188d498e12e9956161249984fae2669bec5be93325",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_21.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_22.bin",
+                      "size":  37087,
+                      "sha256":  "6c86c3389f020b817b20a20a28449a2039ea4e89470b36fded5e2ee4b034239b",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_22.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_23.bin",
+                      "size":  34703,
+                      "sha256":  "66e8f9ea75a52537592632c533145a5a26e2daf705ab73992f01d0e8fd38884e",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_23.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_24.bin",
+                      "size":  5135,
+                      "sha256":  "b5d14eb187a93d099b6e13131189e4b9e24a1bfc3d7716fd30a332a185a2caa1",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_24.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_25.bin",
+                      "size":  3220,
+                      "sha256":  "0e692440a76e1ee7fbc189fe9b0dd7830ec0cbfe5f19826e6b604a9efa87d3e2",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_25.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_26.bin",
+                      "size":  24130,
+                      "sha256":  "ed156fc7538e69fc600bd87b60b869b9235d9c5768ff64b69bc17c1f4cfb9153",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_26.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_27.bin",
+                      "size":  26025,
+                      "sha256":  "5cb8170a35c77c32256493dd0a26dae986190a1bd3a67643f73257e6fddadfa0",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_27.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_28.bin",
+                      "size":  302,
+                      "sha256":  "3b2ee55a13f13ee75f1bee8bd87c657472db7cf056fdd58951f65cae68711cd7",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_28.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_29.bin",
+                      "size":  5139,
+                      "sha256":  "c424f66bfda798c19ccf1e5d89c949e0abb6ae49ba6e854ef928a24d0ddcb6c5",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_29.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_30.bin",
+                      "size":  10266,
+                      "sha256":  "a9e943e5876d80d1b04846c5dd26ba1a61f15d84d4b31b1a9eaa6adbf27dbac5",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_30.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_31.bin",
+                      "size":  10451,
+                      "sha256":  "047688007a7da2bf6c0d4ec20767311a326798e64ceb6152f72c19f831c12379",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_31.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_32.bin",
+                      "size":  11475,
+                      "sha256":  "fa83dc09d1e9cdd78a8afedeb109c34889f7af4d5a7251a693fe5dd8f9745592",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_32.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_34.bin",
+                      "size":  248,
+                      "sha256":  "bd95d414676e9c7dde167c1b3f9d91f988ed5db9304feb79654d8a92b891f653",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_34.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_4.bin",
+                      "size":  908,
+                      "sha256":  "f3114f5348f18f82b8ba2be83b0b686d2eb35e6f74c825e7cb8580645590132f",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_4.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_5.bin",
+                      "size":  18807,
+                      "sha256":  "436c469817c3a31faed487809451f4fc05ad208ee57a65fb34a8fc57c887a6ab",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_5.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_6.bin",
+                      "size":  1574,
+                      "sha256":  "fae60c215780e6138bfd655123093edae94f14c37452d1dc38a85aa0b66c3862",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_6.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_7.bin",
+                      "size":  1531,
+                      "sha256":  "51f449adefadd957e133a27069741bf5bc6ac1749d48d7b68d473562230a471c",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_7.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_8.bin",
+                      "size":  427,
+                      "sha256":  "e4588f510a10120d71168e3dac2bda1477a879088a41c50518deb9fc36327fbd",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_8.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/SSDT_9.bin",
+                      "size":  916,
+                      "sha256":  "8cf8b2499ee60e19e5945614ede077d5b99575754b20078c7b1b78d7ffcf546f",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/SSDT_9.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/acpi/XSDT_3.bin",
+                      "size":  428,
+                      "sha256":  "e8d553048cf3c8c9f9109a4b5a6f0b55f7aa91792a8e9cebb10e16faf167bca9",
+                      "originalPath":  "issue97/diagnostic/PreySense-HardwareReport-20261204-135105-570/acpi/XSDT_3.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/extracted/ZBJ_ec_0.bin",
+                      "size":  159744,
+                      "sha256":  "cc3af5a100bb1ea29efc54343ebb5d7206d7e8f8a39037c8dfbb16f517da90fa",
+                      "originalPath":  "issue97/acer-v128/extracted/images/ae1cd002bc67aea67724aaa67778190335417de32e88df74cc72a3301f4b0e17/ZBJ_ec_0.bin"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/PHN16-73-V1.28.zip",
+                      "size":  17233662,
+                      "sha256":  "0a6a4a082e5132b674ac755cb0f5dabef5e89cefa04ece3f4cc827beefca2b99",
+                      "originalPath":  "issue97/PHN16-73-V1.28.zip"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/ZBJ_V1_28.7z",
+                      "size":  17119656,
+                      "sha256":  "74d7c3f2501ac71fbfa95ca852fbf401b2770a716d6ce6b2c8f155ccc2552551",
+                      "originalPath":  "issue97/acer-v128/ZBJ_V1_28.7z"
+                  },
+                  {
+                      "path":  "PHN16-73/1.28/ZBJ-ACD_EC_1.08.bin",
+                      "size":  262144,
+                      "sha256":  "e6532bf2204f26ebd3b11ebf00786f6771c0b07b85f6c5f911878e7495203a0d",
+                      "originalPath":  "issue97/acer-v128/ZBJ-ACD_EC_1.08.bin"
+                  },
+                  {
+                      "path":  "PT14-52T/1.31/ec126ff3a91ba21c013d38c52cf5d3b642bea2cba8a4322674c5f22573015e48.zip",
+                      "size":  16397849,
+                      "sha256":  "ec126ff3a91ba21c013d38c52cf5d3b642bea2cba8a4322674c5f22573015e48",
+                      "originalPath":  "publication-archive/primary-untracked/artifacts/firmware-research/library/PT14-52T/1.31/official/PT14-52T/1.31/ec126ff3a91ba21c013d38c52cf5d3b642bea2cba8a4322674c5f22573015e48.zip"
+                  }
+              ]
+}
