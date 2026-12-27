@@ -38,3 +38,4 @@ Need to report a missing control or request support for your laptop?
 - [Shared controller files](https://github.com/hammadzaigham/Acer-Firmware-Archive/tree/main/ec-research) — ZBJ-KQ 1.08 and ZPC 1.05 controller images
 - [Old PreySense branches](https://github.com/hammadzaigham/Acer-Firmware-Archive/raw/main/git-archive/retired-remote-branches.bundle) — archived git bundle from earlier PreySense development
 - [File list and checksums](https://github.com/hammadzaigham/Acer-Firmware-Archive/blob/main/manifest.json) — exact file sizes and SHA-256 values if you want to verify a download
+- [Archived PH16-72 report](https://github.com/hammadzaigham/Acer-Firmware-Archive/blob/main/historical-issues/ph16-72-base-logo-report.md) — preserved record from the retired diagnostics repo
