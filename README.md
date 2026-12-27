@@ -6,6 +6,14 @@ These files are kept here for [PreySense](https://github.com/hammadzaigham/PreyS
 
 > **Be careful:** Only download these files to inspect or verify your laptop. Don't flash extracted `.bin` files onto your laptop unless you know exactly what you're doing.
 
+## Hardware report tool (PreySense Probe)
+
+Need to report a missing control or request support for your laptop?
+
+1. Download the [latest PreySense Probe](https://github.com/hammadzaigham/Acer-Firmware-Archive/releases/latest/download/PreySense-Probe.zip) and choose **Extract All**.
+2. Open the extracted folder, double-click **Create Report**, and select **Yes** when Windows asks.
+3. Attach the newest ZIP in **Reports** (PreySense-HardwareReport-*.zip) along with preysense.log on a [PreySense issue](https://github.com/hammadzaigham/PreySense/issues/new?template=hardware_support.yml).
+
 ## Laptops
 
 | Model | Version | Folder | Files |
