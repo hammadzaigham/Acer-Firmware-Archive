@@ -12,7 +12,7 @@ Need to report a missing control or request support for your laptop?
 
 1. Download the [latest PreySense Probe](https://github.com/hammadzaigham/Acer-Firmware-Archive/releases/latest/download/PreySense-Probe.zip) and choose **Extract All**.
 2. Open the extracted folder, double-click **Create Report**, and select **Yes** when Windows asks.
-3. Attach the newest ZIP in **Reports** (PreySense-HardwareReport-*.zip) along with preysense.log on a [PreySense issue](https://github.com/hammadzaigham/PreySense/issues/new?template=hardware_support.yml).
+3. Attach the newest ZIP in **Reports** (`PreySense-HardwareReport-*.zip`) along with `preysense.log` on a [PreySense issue](https://github.com/hammadzaigham/PreySense/issues/new?template=hardware_support.yml).
 
 ## Laptops
 
